@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SEB Helper Pro</title>
+  <style>
+    body { width: 320px; padding: 10px; font-family: sans-serif; }
+    button, input { width: 100%; margin-top: 8px; }
+    .status { margin-top: 8px; font-weight: bold; }
+    .ok { color: green; }
+    .not { color: gray; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h3>SEB Helper Pro</h3>
+  <div id="statusMsg" class="status not">Не загружен</div>
+  <input type="file" id="sebFile" accept=".seb">
+  <button id="resetBtn">Сбросить настройки</button>
+  <div id="info" style="font-size: 12px; margin-top: 8px; color: gray;"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
